@@ -183,6 +183,14 @@ export interface ReportParameters {
     operationalChassis?: { taxStructure?: string, entityPreference?: string };
   };
 
+  // --- NEW: Custom Analysis Integration ---
+  customAnalysis?: {
+    concerns?: any[]; // CustomConcern[]
+    reportLength?: string;
+    customPages?: number;
+    copilotNotes?: string;
+  };
+
   // --- NEW: Neuro-Symbolic Integration ---
   neuroSymbolicState?: NeuroSymbolicState;
 }
